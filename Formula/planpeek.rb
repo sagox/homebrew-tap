@@ -1,26 +1,26 @@
 class Planpeek < Formula
   desc "Zero-upload SQL EXPLAIN ANALYZE flamegraph, plan diff, and CREATE INDEX advisor"
   homepage "https://github.com/sagox/planpeek"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/sagox/planpeek/releases/download/v0.1.0/planpeek-aarch64-apple-darwin.tar.gz"
-      sha256 "c1457090a0752d7d508e7ca043770dec7641b68009417ddadad65041814c399c"
+      url "https://github.com/sagox/planpeek/releases/download/v0.1.1/planpeek-aarch64-apple-darwin.tar.gz"
+      sha256 "6a28bd95a1a619f1ab0fc989ebe9dbe84f0a8d0a452ab1fb2a932c20a8f19901"
     else
-      url "https://github.com/sagox/planpeek/releases/download/v0.1.0/planpeek-x86_64-apple-darwin.tar.gz"
-      sha256 "f7b809ccabf913ff76d4eaac7c4a29123314d0da57ac9299a840752f81a334e1"
+      url "https://github.com/sagox/planpeek/releases/download/v0.1.1/planpeek-x86_64-apple-darwin.tar.gz"
+      sha256 "3fefb01f318e038f7d753337426818f19e13be30751d3928ed00188c97481087"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/sagox/planpeek/releases/download/v0.1.0/planpeek-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "871f9d429ac67afba4bd18c0ada67d5620d5897f6fe1dfeffaf85b98a6409965"
+      url "https://github.com/sagox/planpeek/releases/download/v0.1.1/planpeek-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "cb979102c063d505cf8e09dcc6c643abab23e07a3f51f96286a60ccfdbb46a3d"
     else
-      url "https://github.com/sagox/planpeek/releases/download/v0.1.0/planpeek-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5ba556b8005cbf520214900f7dd2d97d375f446b4b6ae5a9ab638db34fe68492"
+      url "https://github.com/sagox/planpeek/releases/download/v0.1.1/planpeek-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1d52bb2a252051ee93bd32c12e6e75b67545b19a53bfcf1e8485a9358cb74e4e"
     end
   end
 
@@ -29,6 +29,6 @@ class Planpeek < Formula
   end
 
   test do
-    assert_match "0.1.0", shell_output("#{bin}/planpeek --version")
+    assert_match "0.1.1", shell_output("#{bin}/planpeek --version")
   end
 end
