@@ -1,26 +1,26 @@
 class Devpad < Formula
-  desc "Zero-egress offline developer workbench for your terminal and browser"
+  desc "Zero-egress offline developer & AI-protocol workbench for terminal, browser, and MCP"
   homepage "https://github.com/sagox/devpad"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/sagox/devpad/releases/download/v0.2.0/devpad_v0.2.0_darwin_arm64.tar.gz"
-      sha256 "4f7369220d361333453cc65ec1ab75b47a2301b90b269141056a210827af1c28"
+      url "https://github.com/sagox/devpad/releases/download/v0.3.0/devpad_v0.3.0_darwin_arm64.tar.gz"
+      sha256 "f19911a3da64121fba35256bcebb23fdc7b3047e26ce5b1886fd827be611db49"
     else
-      url "https://github.com/sagox/devpad/releases/download/v0.2.0/devpad_v0.2.0_darwin_amd64.tar.gz"
-      sha256 "1fe59f06b50758ac964d953da254e94d24dca5b455549f662023d6adf13854f1"
+      url "https://github.com/sagox/devpad/releases/download/v0.3.0/devpad_v0.3.0_darwin_amd64.tar.gz"
+      sha256 "5c8858aac5487980a7751d33ed0c756eb929e7468903851e70085fcec8df1e82"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/sagox/devpad/releases/download/v0.2.0/devpad_v0.2.0_linux_arm64.tar.gz"
-      sha256 "64ce06cfcb8ffabedf74ddca4f53b51a3c7cff53dee58749536d92588913a0c3"
+      url "https://github.com/sagox/devpad/releases/download/v0.3.0/devpad_v0.3.0_linux_arm64.tar.gz"
+      sha256 "73f951975c70ae983439d3a16b95f3b3a8f7042093d6c2cafc6ec473e0f4e2e9"
     else
-      url "https://github.com/sagox/devpad/releases/download/v0.2.0/devpad_v0.2.0_linux_amd64.tar.gz"
-      sha256 "dbf787d54d862308dae51875bf2ef5e4997d5cbdeac6ffd07a946075a7eae75d"
+      url "https://github.com/sagox/devpad/releases/download/v0.3.0/devpad_v0.3.0_linux_amd64.tar.gz"
+      sha256 "2be1fd8bc4800e6c81155bcf1961ce36f9683299e000d24d3cd48f87912d8107"
     end
   end
 
@@ -29,6 +29,6 @@ class Devpad < Formula
   end
 
   test do
-    assert_match "0.2.0", shell_output("#{bin}/devpad --version")
+    assert_match "0.3.0", shell_output("#{bin}/devpad --version")
   end
 end
