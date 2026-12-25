@@ -1,26 +1,26 @@
 class Thinkxray < Formula
-  desc "Zero-config local coding-agent session, token-burn & reasoning loop X-Ray"
+  desc "Zero-config coding-agent session, Stop hook, token-burn & loop X-Ray"
   homepage "https://github.com/sagox/thinkxray"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/sagox/thinkxray/releases/download/v0.2.0/thinkxray-aarch64-apple-darwin.tar.gz"
-      sha256 "8a516cdbd916d45aaeed2a429dfa35701fe354ed9996c8800f7f47adbda5a7ea"
+      url "https://github.com/sagox/thinkxray/releases/download/v0.3.0/thinkxray-aarch64-apple-darwin.tar.gz"
+      sha256 "23306c04ccce58f2f2cae7488b1c0ad298c1ca5a85125da40a9014fb0af73f3c"
     else
-      url "https://github.com/sagox/thinkxray/releases/download/v0.2.0/thinkxray-x86_64-apple-darwin.tar.gz"
-      sha256 "d97fce7a0b94cf84c1ad5624a91da9ced7d9fdd2d1779fa4b62795232d9a02ce"
+      url "https://github.com/sagox/thinkxray/releases/download/v0.3.0/thinkxray-x86_64-apple-darwin.tar.gz"
+      sha256 "09e87897a49498cf318685bfdf77c4714c6f9b7a2ca1384b45cf85a4f8c885e2"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/sagox/thinkxray/releases/download/v0.2.0/thinkxray-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3e43f41713922ffbdeebc81e5aceb2b2457779e628121d7782d37d5483b91290"
+      url "https://github.com/sagox/thinkxray/releases/download/v0.3.0/thinkxray-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "63a78da312b37a8f4d4b85e317b93fec9edb7dd8519233a3f56aec00a1104df1"
     else
-      url "https://github.com/sagox/thinkxray/releases/download/v0.2.0/thinkxray-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "68a25936ca5a327d742ed215df9d6f2279cf01d47b3a42b9fb7b3cb714f14902"
+      url "https://github.com/sagox/thinkxray/releases/download/v0.3.0/thinkxray-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d40c0d8eefce8ee07c857b49e0837c31e627f9878c3907a25501d84347923616"
     end
   end
 
@@ -29,6 +29,6 @@ class Thinkxray < Formula
   end
 
   test do
-    assert_match "0.2.0", shell_output("#{bin}/thinkxray --version")
+    assert_match "0.3.0", shell_output("#{bin}/thinkxray --version")
   end
 end
