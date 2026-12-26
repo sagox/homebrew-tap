@@ -1,26 +1,26 @@
 class ReadmeVisualSkill < Formula
-  desc "Zero-dependency README visual auditor, 6-archetype transformer, and dark/light SVG kit"
+  desc "Zero-dependency README auditor, 6-archetype transformer, and 48-icon dark/light SVG kit"
   homepage "https://github.com/sagox/readme-visual-skill"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/sagox/readme-visual-skill/releases/download/v0.3.0/readme-visual-skill-aarch64-apple-darwin.tar.gz"
-      sha256 "2a93d88a14ca5957f37ce790aa5edd2a1acbb8d693277acfdb3c1dd176efbcc6"
+      url "https://github.com/sagox/readme-visual-skill/releases/download/v0.4.0/readme-visual-skill-aarch64-apple-darwin.tar.gz"
+      sha256 "464ee17d1c689dde7c36398d64dabca991f7c813c3d33aa2171cee95464ce796"
     else
-      url "https://github.com/sagox/readme-visual-skill/releases/download/v0.3.0/readme-visual-skill-x86_64-apple-darwin.tar.gz"
-      sha256 "597c7207706120df26d73baefb5786fcd361a4b37620f834ebe85fed31dd0102"
+      url "https://github.com/sagox/readme-visual-skill/releases/download/v0.4.0/readme-visual-skill-x86_64-apple-darwin.tar.gz"
+      sha256 "c31b3ca20cdd7d3d94b6f0523dabfc95bd2bec230beb85362388e52cdd211319"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/sagox/readme-visual-skill/releases/download/v0.3.0/readme-visual-skill-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "36c8f538822bb04bb327170dbaeaf350c8ec99b1226b7a2a2850c0062a250b6b"
+      url "https://github.com/sagox/readme-visual-skill/releases/download/v0.4.0/readme-visual-skill-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c79c2c4383101872f5bc23d2e55bb54887c5ed3cf09c8241383eddbb911edc6f"
     else
-      url "https://github.com/sagox/readme-visual-skill/releases/download/v0.3.0/readme-visual-skill-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f5095e57a8e0af9b0fb2ca19c2f0ba2b82e048cd299c3e98f62f2155840e5f77"
+      url "https://github.com/sagox/readme-visual-skill/releases/download/v0.4.0/readme-visual-skill-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5f1c14346a7f24fd43675283fe210a046e09680624700cb40938379e04474ef9"
     end
   end
 
@@ -29,6 +29,6 @@ class ReadmeVisualSkill < Formula
   end
 
   test do
-    assert_match "0.3.0", shell_output("#{bin}/readme-visual-skill --version")
+    assert_match "0.4.0", shell_output("#{bin}/readme-visual-skill --version")
   end
 end
